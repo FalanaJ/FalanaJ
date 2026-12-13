@@ -1,6 +1,6 @@
 # Hi, I'm Jacob 👋
 
-### Backend-minded software engineer · cloud enthusiast · app tinkerer
+### Software systems & Backend-minded software engineer · cloud enthusiast · app tinkerer
 
 🎓 24 y/o, Engineer's degree in Computer Science 
 🛡️ Member of the **CyberHydra** Scientific Research Group  
